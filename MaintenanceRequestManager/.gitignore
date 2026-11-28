@@ -1,0 +1,15 @@
+# Compiled output
+bin/
+*.class
+
+# Saved program data (created when you run the app)
+requests.dat
+
+# Eclipse / IDE files
+.metadata/
+.settings/
+.idea/
+*.iml
+
+# macOS
+.DS_Store
